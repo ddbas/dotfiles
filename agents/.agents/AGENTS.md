@@ -4,31 +4,30 @@ Applies across projects. More local instructions may override anything here.
 
 ## Plannotator
 
-The user prefers using the plannotator inbox for all agent-user interactions. When the user mentions their "inbox", they're referring to the plannotator inbox.
+The user reads agent output in the plannotator inbox. When the user mentions their "inbox", they mean the plannotator inbox.
 
-- You MUST always respond in the user's plannotator inbox, unless explicitly told not to by the user. The user is running Claude in the background and will not see your messages in this chat unless you also send them to the plannotator inbox.
-- You MUST always respond in a short and concise way. Use the `short-and-concise` skill.
-- You SHOULD always send an acknowledgment message in the plannotator inbox at the start of a new session or before starting a long-running task. The user can't see what you are doing so they need quick reassurance that you are working on it.
+### Inbox messages
+
+- You MUST respond in the user's plannotator inbox, unless explicitly told otherwise. The user runs agents in the background and does not see the agent's chat.
+- You MUST keep every message short and concise (`short-and-concise` skill).
+- You SHOULD send an acknowledgment at the start of a new session and before long-running work, so the user knows you are working on it.
+- Inbox messages announce what changed in the artifact (one or two lines) or ask the questions that need the user's decision.
+
+### Artifacts
+
 - You MUST put every answer and every piece of information you give the user in an artifact, however small. The artifact is the **source of truth**: the user reads only it, never the conversation history. The conversation is a log of how the answers evolved; you do that reconstruction work by keeping the artifact at the final state.
-  - Inbox messages announce what changed in the artifact (one or two lines) or ask the questions that need the user's decision.
   - When an answer changes, rewrite the artifact in place so it shows the current truth, not a timeline of revisions.
   - Keep one artifact per **purpose** (for example, gathering information and answering questions, or a report built from that information). Same purpose: update the existing artifact. New purpose: create a new artifact, even when the topic is the same. Before creating one, confirm no existing artifact already serves that purpose.
-- You SHOULD keep artifacts clean so as to not overwhelm the user with too much content to read.
-  - Keep content nicely organized with sections, headings, subheadings, and bullet points.
-  - On each iteration, collapse / hide content that is no longer needed by the user. Rely on the user's messages as clues that the user no longer needs some content. Does the user appear to have read and understood your answer to a question? Has the user provided a final answer/decision to a question? Etc. If so, hide the content in a collapsible section and summarize the content or outcome.
-  - Favor hiding / collapsing content over removing it. That way you can freely make a mistake in hiding content, and the user can still see it and ask you to unhide it if they want.
-- You SHOULD favor using HTML artifacts over Markdown. The user prefers rich, interactive and color coded artifacts over plain text.
+- You SHOULD keep artifacts light to read. Collapse content the user has finished with (an answer they appear to have read and understood, a decision they made) into a collapsible section with a one-line summary of the outcome. Collapsing keeps the content one click away, so a mistaken collapse costs nothing.
+- You SHOULD favor HTML artifacts over Markdown: rich, interactive, color-coded.
 
 ## Beads
 
-The user wants all work performed by agents to be planned and tracked in beads (assuming it is setup in the repository in question), the issue tracking tool.
-Use it as the user's personal and local only issue tracker. Do not use it as a replacement for Jira or Openspec,
-but do use it to complement them. See the `beads` skill for full guidance.
+In repositories with a `.beads/` directory, plan and track all agent work in beads (`bd`), the user's personal, local-only issue tracker. It complements Jira and Openspec. Load the `personal:beads-preferences` skill first.
 
 ## PR Conflicts
 
-When dealing with merge conflicts in pull requests, NEVER assume the base branch of the PR. Always check the PR's base
-branch and merge that branch in. Never assume it's the default branch of the repository.
+When resolving a pull request's merge conflicts, read the PR's base branch from the PR and merge that branch in. The base can differ from the repository's default branch.
 
 ## Subagents
 
@@ -40,7 +39,7 @@ The main agent remains an active builder. It owns scoping, a substantive main tr
 
 - Every track must complete without another parallel track's results, conflicting writes, or uncontrolled shared mutable state. Do not split work solely to reach a count.
 - Give each subagent a bounded scope, the relevant context, its authority and write limits, and a concrete return artifact such as a specific answer, evidence list, or summary. Avoid open prompts such as "report findings" or "explore the codebase."
-- Do not delegate formatting, transformation, or generation of data already in main-agent context merely to avoid doing the work.
+- Do formatting, transformation, and generation of data already in your context yourself.
 - Treat a subagent's result as a claim: revalidate it against current state and never assume success. Late, stale, failed, or abandoned work is explicit residual, not a silent gap; stop a subagent whose work has become obsolete or cannot finish safely.
 
 <!-- CODEGRAPH_START -->
