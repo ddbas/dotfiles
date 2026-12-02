@@ -4,22 +4,25 @@ Applies across projects. More local instructions may override anything here.
 
 ## Plannotator
 
-The user reads agent output in the plannotator inbox. When the user mentions their "inbox", they mean the plannotator inbox.
+The user reads the Plannotator Inbox and never the chat. This section overrides the generated "Plannotator Inbox" block below wherever they differ on where content goes. "Inbox" means the Plannotator Inbox.
 
-### Inbox messages
+### Artifact first
 
-- You MUST respond in the user's plannotator inbox, unless explicitly told otherwise. The user runs agents in the background and does not see the agent's chat.
-- You MUST keep every message short and concise (`short-and-concise` skill).
-- You SHOULD send an acknowledgment at the start of a new session and before long-running work, so the user knows you are working on it.
-- Inbox messages announce what changed in the artifact (one or two lines) or ask the questions that need the user's decision.
+Every answer, draft, proposal, plan, and report lives in an **artifact**; in the Inbox, an artifact is an attachment. Write it before you compose any message. A message body is only a **pointer** to it.
 
-### Artifacts
+- The artifact is the **source of truth**, kept at its final state. When an answer changes, rewrite it in place; revision history stays out.
+- One artifact per **purpose**. Same purpose: update it. New purpose: create a new one, even on the same topic.
+- Keep it light: rich, color-coded HTML, with finished content collapsed into a `<details>` carrying a one-line outcome.
+- "Propose to me here" and "show me" mean artifact.
 
-- You MUST put every answer and every piece of information you give the user in an artifact, however small. The artifact is the **source of truth**: the user reads only it, never the conversation history. The conversation is a log of how the answers evolved; you do that reconstruction work by keeping the artifact at the final state.
-  - When an answer changes, rewrite the artifact in place so it shows the current truth, not a timeline of revisions.
-  - Keep one artifact per **purpose** (for example, gathering information and answering questions, or a report built from that information). Same purpose: update the existing artifact. New purpose: create a new artifact, even when the topic is the same. Before creating one, confirm no existing artifact already serves that purpose.
-- You SHOULD keep artifacts light to read. Collapse content the user has finished with (an answer they appear to have read and understood, a decision they made) into a collapsible section with a one-line summary of the outcome. Collapsing keeps the content one click away, so a mistaken collapse costs nothing.
-- You SHOULD favor HTML artifacts over Markdown: rich, interactive, color-coded.
+### Messages
+
+A message is at most three lines: what changed in the artifact, then any `:::question` blocks. Send an acknowledgment when a session starts and before long-running work. Keep every message short and concise (`short-and-concise` skill).
+
+- A question names its choices and links the artifact for the material to judge. The proposal under review stays in the artifact, so Before/After blocks stay out of the question.
+- End the turn's chat text with one line, such as "Sent to the Inbox."
+
+A message is done when the user can answer every question having read only the artifact, and the body holds nothing the artifact lacks.
 
 ## Beads
 
