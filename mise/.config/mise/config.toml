@@ -18,6 +18,7 @@ node = "26"
 
 # Former brew formulae (versions as installed by brew at migration time)
 ansible = "15.0.0"
+uv = "latest" # required by mise to install ansible (pypi)
 helm = "4.3.2"
 helmfile = "1.8.5"
 kubectl = "1.37.2"
@@ -59,6 +60,20 @@ dotfile_groups = [
   "tmux",
   "zsh",
 ]
+
+# Deploy only git-tracked files, so ignored runtime state (sessions, auth, history, node_modules)
+# stays out of ~.
+[dotfile_groups.claude]
+root = "claude"
+manifest = "git"
+
+[dotfile_groups.pi]
+root = "pi"
+manifest = "git"
+
+[dotfile_groups.zsh]
+root = "zsh"
+manifest = "git"
 
 [bootstrap.mise_shell_activate]
 zsh = true
