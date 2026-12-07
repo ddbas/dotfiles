@@ -1,8 +1,6 @@
 [settings]
 trusted_config_paths = ["~/repos/", "~/.bonsai"]
 lockfile = true
-# sigstore trust root/signer mismatch makes attestation checks fail for GitHub-hosted tools
-github_attestations = false
 npm.package_manager = "npm"
 idiomatic_version_file_enable_tools = ["node"]
 
