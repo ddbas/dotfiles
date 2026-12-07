@@ -96,9 +96,18 @@
     "defaultMode": "bypassPermissions"
   },
   "model": "sonnet",
+  "worktree": {
+    "bgIsolation": "none"
+  },
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "plannotator@plannotator": true,
+    "plannotator-run@plannotator": true
   },
   "extraKnownMarketplaces": {
     "plannotator": {
@@ -108,11 +117,6 @@
       }
     }
   },
-  "enabledPlugins": {
-    "figma@claude-plugins-official": true,
-    "typescript-lsp@claude-plugins-official": true,
-    "plannotator@plannotator": true
-  },
   "modelSettings": {
     "claude-sonnet-5-5": {
       "effortLevel": "medium"
@@ -120,8 +124,5 @@
   },
   "skipDangerousModePermissionPrompt": true,
   "theme": "dark-ansi",
-  "skipAutoPermissionPrompt": true,
-  "worktree": {
-    "bgIsolation": "none"
-  }
+  "skipAutoPermissionPrompt": true
 }
