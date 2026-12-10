@@ -1,6 +1,6 @@
 {
   "theme": {
-    "mode": "system",
+    "mode": "light",
     "light": "plannotator",
     "dark": "plannotator"
   },
@@ -57,5 +57,12 @@
       "feedback"
     ]
   },
-  "inboxSidebarRev": 6
+  "inboxSidebarRev": 6,
+  "inboxCapabilityFlips": {
+    "scheduled_threads": {
+      "at": 1796310465045,
+      "by": "ibx_01M8SK903KCR3TTQ0EZDN0N6SK"
+    }
+  },
+  "inboxScheduledThreads": true
 }

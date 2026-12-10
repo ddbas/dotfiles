@@ -21,15 +21,15 @@
       "sourceType": "github"
     },
     "grilling": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
     "plannotator-annotate": {
-      "commit": "adc9be7ebe6ed224d1a02ad6b952b58f97239d00",
-      "computedHash": "dc29d0d863b808140635c8b99be5e5738b91e3e7a38a381510f244abeaafd6bd",
+      "commit": "b485b160cc33faf77dc92b7a0f5ad161e82e1252",
+      "computedHash": "46d0d8cb80c36763394d699470cf0520aff4b51ac3933dc985dab7c7423ea14e",
       "ref": "main",
       "skillPath": "apps/skills/core/plannotator-annotate/SKILL.md",
       "source": "backnotprop/plannotator",
@@ -52,8 +52,8 @@
       "sourceType": "github"
     },
     "prototype": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "computedHash": "1e3ba2202a5b77b8aa50bc4447432331d6e42590e53ec0935689662cfed199ca",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "computedHash": "3401d13909707b567ebffae8759651699929ab1a4a771b71a2de9730712c6361",
       "skillPath": "skills/engineering/prototype/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -65,9 +65,16 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "wait-what": {
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "computedHash": "70c9bf9f5a84b6849760f9492f569d5aa12307a0310323fde5f583144730c26c",
+      "skillPath": "skills/productivity/wait-what/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
     "wayfinder": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "computedHash": "bd82983c105881f6cb0c15e5d029c0d5fca756939b69eebe94e49003069a276f",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "computedHash": "1759f6f809537f973152b04fef4f4391fae0cf488051426af68c247e1a7f3e11",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
