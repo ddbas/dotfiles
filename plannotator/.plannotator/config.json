@@ -1,6 +1,6 @@
 {
   "theme": {
-    "mode": "light",
+    "mode": "dark",
     "light": "plannotator",
     "dark": "plannotator"
   },
@@ -14,10 +14,10 @@
     "dismissed": false
   },
   "inboxRows": [
+    "highlight",
     "hideAgents",
     "smallNames",
     "hideProject",
-    "unreadDot",
     "relativeTime",
     "titleFirst",
     "marksThreads",
@@ -25,20 +25,18 @@
     "dividers",
     "statusMark"
   ],
-  "inboxRowsRev": 117,
+  "inboxRowsRev": 129,
   "inboxRowsDefaults": 2,
   "inboxRowsPrev": [
+    "highlight",
     "hideAgents",
-    "smallNames",
     "hideProject",
-    "unreadDot",
     "relativeTime",
     "titleFirst",
     "marksThreads",
     "markDot",
     "dividers",
-    "statusMark",
-    "hideMachineNames"
+    "statusMark"
   ],
   "inboxRowsBy": null,
   "inboxTextSize": 15,
@@ -47,34 +45,47 @@
       "search",
       "new-message",
       "inbox",
+      "drafts",
       "board",
       "scheduled",
-      "shape",
       "artifacts",
-      "reviews",
-      "drafts"
+      "reviews"
     ],
     "bottom": [
       "copy-prompt",
-      "feedback",
       "usage",
       "settings"
     ],
     "hidden": [
-      "copy-prompt",
-      "feedback"
-    ]
+      "agents",
+      "projects",
+      "copy-prompt"
+    ],
+    "v": 2
   },
-  "inboxSidebarRev": 6,
+  "inboxSidebarRev": 16,
   "inboxCapabilityFlips": {
     "scheduled_threads": {
       "at": 1796310465045,
       "by": "ibx_01M8SK903KCR3TTQ0EZDN0N6SK"
+    },
+    "code_review": {
+      "at": 1797449510100,
+      "by": "ibx_01MA05579EPCJPCK8VXPE03NZQ"
     }
   },
   "inboxScheduledThreads": true,
   "inboxSound": {
     "when": "messages"
   },
-  "urlHost": "plannotator.localhost"
+  "urlHost": "plannotator.localhost",
+  "inboxFont": "",
+  "inboxCodeReview": false,
+  "inboxAgentStatus": true,
+  "favicon": "yellow",
+  "inboxShowArchived": {
+    "on": true,
+    "rev": 3,
+    "by": "ibx_01MA05H5WYSWHHP9D2B86AES9C"
+  }
 }
