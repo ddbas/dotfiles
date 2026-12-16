@@ -14,23 +14,31 @@
     "dismissed": false
   },
   "inboxRows": [
-    "roomy",
-    "previewTwo",
+    "hideAgents",
+    "smallNames",
+    "hideProject",
+    "unreadDot",
     "relativeTime",
+    "titleFirst",
     "marksThreads",
-    "marksProjects",
-    "repoLogo",
-    "agentProjectIcons"
+    "markDot",
+    "dividers",
+    "statusMark"
   ],
-  "inboxRowsRev": 35,
+  "inboxRowsRev": 117,
   "inboxRowsDefaults": 2,
   "inboxRowsPrev": [
-    "roomy",
-    "previewTwo",
+    "hideAgents",
+    "smallNames",
+    "hideProject",
+    "unreadDot",
     "relativeTime",
+    "titleFirst",
     "marksThreads",
-    "marksProjects",
-    "repoLogo"
+    "markDot",
+    "dividers",
+    "statusMark",
+    "hideMachineNames"
   ],
   "inboxRowsBy": null,
   "inboxTextSize": 15,
@@ -64,5 +72,9 @@
       "by": "ibx_01M8SK903KCR3TTQ0EZDN0N6SK"
     }
   },
-  "inboxScheduledThreads": true
+  "inboxScheduledThreads": true,
+  "inboxSound": {
+    "when": "messages"
+  },
+  "urlHost": "plannotator.localhost"
 }

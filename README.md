@@ -22,8 +22,14 @@ tools, clones repos and deploys dotfiles. `~/.zshrc` is written by mise (its act
 ## Update
 
 ```sh
-mise bootstrap --update
+mise bootstrap --update --upgrade
 ```
+
+- `--update` refreshes package metadata and fast-forwards repositories, including this dotfiles
+  checkout, then bootstraps from the new commit.
+- `--upgrade` upgrades installed packages and tools, as well as installing missing ones.
+
+Use either flag alone for a partial refresh. A plain `mise bootstrap` only installs what's missing.
 
 ## Uninstall
 
