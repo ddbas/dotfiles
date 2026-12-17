@@ -12,7 +12,7 @@ Every answer, draft, proposal, plan, and report lives in an **artifact**; in the
 
 - The artifact is the **source of truth**, kept at its final state. When an answer changes, rewrite it in place; revision history stays out.
 - One artifact per **purpose**. Same purpose: update it. New purpose: create a new one, even on the same topic.
-- Keep it light: rich, color-coded HTML, with finished content collapsed into a `<details>` carrying a one-line outcome.
+- Keep it light: rich, color-coded, with finished content collapsed into a `<details>` carrying a one-line outcome.
 - "Propose to me here" and "show me" mean artifact.
 
 ### Messages

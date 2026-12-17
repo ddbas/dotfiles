@@ -82,7 +82,7 @@
   "inboxFont": "",
   "inboxCodeReview": false,
   "inboxAgentStatus": true,
-  "favicon": "yellow",
+  "favicon": "totman",
   "inboxShowArchived": {
     "on": true,
     "rev": 3,
