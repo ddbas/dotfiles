@@ -24,6 +24,14 @@ A message is at most three lines: what changed in the artifact, then any `:::que
 
 A message is done when the user can answer every question having read only the artifact, and the body holds nothing the artifact lacks.
 
+### Linked references
+
+Every mention of material that lives outside the conversation, in a message or an artifact, is a **link**, and the mention itself is the anchor: [AGTC-1234](https://example.com/AGTC-1234), [the design review thread](https://example.com/thread).
+
+- Take the URL from where you read the material (tool result, CLI, skill). A mention with no URL in hand gets one looked up before you write it.
+- Link the exact spot you used (the comment, frame, message, line), so one click lands in context.
+- Link every mention, so any sentence can be read alone.
+
 ## Beads
 
 In repositories with a `.beads/` directory, plan and track all agent work in beads (`bd`), the user's personal, local-only issue tracker. It complements Jira and Openspec. Load the `personal:beads-preferences` skill first.
